@@ -1,0 +1,16 @@
+# API authorization
+
+Part of the [SHADEX Research Portfolio](https://github.com/Chetan-Biranje/SHADEX-Research-Portfolio).
+
+## Historical work
+
+Historical handover documents a role-matrix scanner, a correction to BOLA/BFLA classification, and expansion from 5 to 11 tests. Original source and CI results have not been re-verified.
+
+## Publication status
+
+Retrospective research summary prepared with AI assistance. The original implementation, reports and raw evidence are not included. Newly written recommendations are not evidence of completed tests.
+
+## Documentation
+
+- [Technical analysis and remediation](docs/RESEARCH.md)
+- [Responsible disclosure](SECURITY.md)
