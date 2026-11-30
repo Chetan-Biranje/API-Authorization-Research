@@ -14,3 +14,12 @@ Retrospective research summary prepared with AI assistance. The original impleme
 
 - [Technical analysis and remediation](docs/RESEARCH.md)
 - [Responsible disclosure](SECURITY.md)
+
+## Reproducibility
+
+- [Research protocol](docs/REPRODUCIBILITY.md)
+
+- [New synthetic Python lab](labs/test_synthetic_lab.py)
+- [CI workflow](.github/workflows/lab-tests.yml)
+
+Run from a local clone with Python 3: `python -m unittest discover -s labs -p "test_*.py" -v`. Test execution has not yet been independently verified. This is a new AI-assisted example, not recovered historical code.
