@@ -13,6 +13,7 @@ Retrospective research summary prepared with AI assistance. The original impleme
 ## Documentation
 
 - [Technical analysis and remediation](docs/RESEARCH.md)
+- [BOLA and BFLA](docs/BOLA-VS-BFLA.md)
 - [Responsible disclosure](SECURITY.md)
 
 ## Reproducibility
@@ -20,6 +21,7 @@ Retrospective research summary prepared with AI assistance. The original impleme
 - [Research protocol](docs/REPRODUCIBILITY.md)
 
 - [New synthetic Python lab](labs/test_synthetic_lab.py)
+- [Lab: BOLA and BFLA](labs/test_bola_ownership.py)
 - [CI workflow](.github/workflows/lab-tests.yml)
 
 Run from a local clone with Python 3: `python -m unittest discover -s labs -p "test_*.py" -v`. Test execution has not yet been independently verified. This is a new AI-assisted example, not recovered historical code.
