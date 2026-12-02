@@ -1,6 +1,7 @@
 """New synthetic lab: deny-by-default object and function authorization."""
 import unittest
 
+
 def allowed(actor, role, owner, operation):
     if not actor or not owner or role not in {"member", "admin"}:
         return False
