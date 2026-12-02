@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/Chetan-Biranje"><img src="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/926e0449a37d1d4c6c67c318755f7a2f91eb4e67/assets/shadex-research-banner.svg" width="760" alt="ShadeX · Cybersecurity Researcher"></a>
+  <a href="https://github.com/Chetan-Biranje"><img src="https://raw.githubusercontent.com/Chetan-Biranje/Chetan-Biranje/5111ad7a69727a059cb723284364beec35255274/assets/shadex-command-center.svg" width="760" alt="ShadeX at a neon-blue cybersecurity command center"></a>
 </p>
 <p align="center">
   <a href="https://github.com/Chetan-Biranje">Researcher profile</a> ·
