@@ -35,6 +35,14 @@ Retrospective research summary prepared with AI assistance. The original impleme
 
 Run from a local clone with Python 3: `python -m unittest discover -s labs -p "test_*.py" -v`. Test execution has not yet been independently verified. This is a new AI-assisted example, not recovered historical code.
 
+## Source and example checklist
+
+Use this checklist alongside [Reproducibility](#reproducibility).
+
+- [ ] Open each source link and check that the cited passage supports the claim for the stated version. Record the title and date checked.
+- [ ] Label invented inputs and expected outputs as synthetic. For example, `example.org` in a sample report is a placeholder. Remove private identifiers and credentials.
+- [ ] Mark a result as confirmed only when a reviewer can reproduce it from the recorded steps, environment and observed output. Otherwise label it unverified.
+
 ## First contribution
 
 Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/API-Authorization-Research/issues/3). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
